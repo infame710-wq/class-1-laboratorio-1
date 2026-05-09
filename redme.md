@@ -1,1 +1,0 @@
-# class 1 laboratorio 1
